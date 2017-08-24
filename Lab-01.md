@@ -2,22 +2,26 @@
 
 ## Integrantes do grupo:
 1.  **Elton Rodrigues** - Analise de requisitos, programação e integração
-* 4° período
+* Idade: 21 anos
+* 4° período do curso de Ciências da Computação
 * programação em Java e C
 * experiência no mercado de trabalho na área de vendas
 ***
 2. **Lucas Levi** - Analise de requisitos, programação e integração
-* 4° período
+* Idade: 18 anos
+* 4° período do curso de Ciências da Computação
 * programação em Java, C e PHP
 * programação web
 ***
 3. **Thalysson Silveira** - Analise de requisitos, programação e integração
-* 4° período
+* Idade: 20 anos
+* 4° período do curso de Ciências da Computação
 * programação em Java e C
 * experiência de trabalho na área de informatica e experiência jurídica
 ***
 4. **Yuri Kamagoe** - Analise de requisitos, programação e integração
-* 4° período
+* Idade: 20 anos
+* 4° período do curso de Ciências da Computação
 * programação em Java e C
 * experiência em docência matemática
 
