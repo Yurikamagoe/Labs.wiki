@@ -37,8 +37,8 @@ A aplicação ajudará o gerenciamento de vendas e reservas de livros da bibliot
 
 A aplicação contará com uma interface com recursos tais como: Consultar o acervo da biblioteca, opções de pesquisa avançado, reservar e comprar livros online, verificar disponibilidade de livros em estoque, verificar informações de autor e datas de lançamento. 
 
+
+
 Restrições: 
 * Geográfica - Apenas para usuários da localidade da biblioteca Soul Society.
-
-
 
