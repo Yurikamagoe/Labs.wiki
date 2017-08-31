@@ -42,3 +42,7 @@ A aplicação contará com uma interface com recursos tais como: Consultar o ace
 Restrições: 
 * Geográfica - Apenas para usuários da localidade da biblioteca Soul Society.
 
+# Casos de Uso
+
+* Resumida
+1. Processo de Venda :100:sacional 
