@@ -45,4 +45,4 @@ Restrições:
 # Casos de Uso
 
 * Resumida
-1. Processo de Venda : :taco: op:
+1. Processo de Venda : :top: *per* 
