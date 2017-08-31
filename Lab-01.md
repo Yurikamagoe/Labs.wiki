@@ -45,4 +45,4 @@ Restrições:
 # Casos de Uso
 
 * Resumida
-1. Processo de Venda :100:sacional 
+1. Processo de Venda : :taco: op:
