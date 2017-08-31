@@ -43,7 +43,7 @@ Restrições:
 
 # Casos de Uso
 
-* Resumida
+* Completo
 1. Realização de compra
 2. Locação
 3. Verificar Disponibilidade
