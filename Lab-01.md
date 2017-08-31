@@ -47,4 +47,4 @@ Restrições:
 1. Realização de compra
 2. Locação
 3. Verificar Disponibilidade
-4. Daocu e chupapito :top: :100: sacional :thinking:  
+4. 
