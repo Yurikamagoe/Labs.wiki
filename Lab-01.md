@@ -45,4 +45,4 @@ Restrições:
 # Casos de Uso
 
 * Resumida
-1. Processo de Venda : :top: *per* 
+1. Processo de Venda : :top: *per* :100: sacional :thinking:  
