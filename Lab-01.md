@@ -45,6 +45,8 @@ Restrições:
 
 ## Lista de Riscos
 
+## Cronograma
+
 # Casos de Uso
 
 * Completo
