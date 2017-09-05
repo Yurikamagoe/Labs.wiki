@@ -43,8 +43,6 @@ A aplicação contará com uma interface com recursos tais como: Consultar o ace
 
 ## Lista de Riscos
 
-## Cronograma
-
 ## Casos de Uso
 
 * Completo
@@ -52,3 +50,5 @@ A aplicação contará com uma interface com recursos tais como: Consultar o ace
 2. Locação
 3. Verificar Disponibilidade
 4. 
+
+## Cronograma
