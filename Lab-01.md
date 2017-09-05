@@ -1,4 +1,4 @@
-# Informações básicas
+# Fase de Concepção(Informações básicas)
 
 ## Integrantes do grupo:
 1.  **Elton Rodrigues** - Analise de requisitos, programação e integração
@@ -31,7 +31,7 @@ Biblioteca Soul Society, que requisitou serviços para a criação de uma aplica
 ## Usuário
 Público em geral que deseja comprar e reservar livros da biblioteca Soul Society, com idade variada.
 
-# Visão de Negócio
+## Visão de Negócio
 
 A aplicação ajudará o gerenciamento de vendas e reservas de livros da biblioteca Soul Society, como também facilitará o acesso e compra para os usuários. A aplicação será desenvolvida para web e aplicativo para o windows.
 A aplicação contará com uma interface com recursos tais como: Consultar o acervo da biblioteca, opções de pesquisa avançado, reservar e comprar livros online, verificar disponibilidade de livros em estoque, verificar informações de autor e datas de lançamento. 
@@ -40,6 +40,8 @@ A aplicação contará com uma interface com recursos tais como: Consultar o ace
 
 Restrições: 
 * Geográfica - Apenas para usuários da localidade da biblioteca Soul Society.
+
+
 
 # Casos de Uso
 
