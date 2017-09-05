@@ -38,7 +38,7 @@ A aplicação contará com uma interface com recursos tais como: Consultar o ace
 
 ## Casos de Uso
 
-Restrições: 
+##Restrições: 
 * Geográfica - Apenas para usuários da localidade da biblioteca Soul Society.
 
 ## Glossário
