@@ -1,4 +1,4 @@
-# Fase de Concepção(Informações básicas)
+# 1-Fase de Concepção(Informações básicas)
 
 ## Integrantes do grupo:
 1.  **Elton Rodrigues** - Analise de requisitos, programação e integração
@@ -38,7 +38,7 @@ A aplicação contará com uma interface com recursos tais como: Consultar o ace
 
 ## Casos de Uso
 
-##Restrições: 
+## Restrições: 
 * Geográfica - Apenas para usuários da localidade da biblioteca Soul Society.
 
 ## Glossário
@@ -47,7 +47,7 @@ A aplicação contará com uma interface com recursos tais como: Consultar o ace
 
 ## Cronograma
 
-# Casos de Uso
+# 2-Casos de Uso
 
 * Completo
 1. Realização de compra
