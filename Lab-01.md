@@ -53,7 +53,7 @@ A aplicação contará com uma interface com recursos tais como: Consultar o ace
 3. **Verificar Disponibilidade**
 4. ****
 
-[img]https://www.spreadshirt.com/image-server/v1/mp/designs/1006336593,width=178,height=178/substitute-shinigami-symbol.png[/img]
+[img]https://www.spreadshirt.com/image-server/v1/mp/designs/1006336593,width=178,height=178/substitute-shinigami-symbol.png[img]
 
 ## Cronograma
 * Interação 1 - Conceitos Básicos(06/09/2017) - (11/10/2017)
