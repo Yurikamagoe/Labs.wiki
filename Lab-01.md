@@ -48,9 +48,12 @@ A aplicação contará com uma interface com recursos tais como: Consultar o ace
 ## Casos de Uso
 
 * Completo
-1. **Realização de compra** - Usuário seleciona o produto desejado na lista de produtos disponíveis, clicando no botão COMPRAR em destaque na interface. Logo após, o produto é adicionado no carro de compras que pode ser acessado livremente pelo usuário. Na aba do carro de comprar, o usuário selecionará a opção concluir compras. Logo após, o item será removido da lista de produtos disponíveis e a compra será concluída. Para finalizar, o usuário receberá os dados da compra. 
+1. **Realização de compra** - 
+
+**Atores
+Usuário seleciona o produto desejado na lista de produtos disponíveis, clicando no botão COMPRAR em destaque na interface. Logo após, o produto é adicionado no carro de compras que pode ser acessado livremente pelo usuário. Na aba do carro de comprar, o usuário selecionará a opção concluir compras. Logo após, o item será removido da lista de produtos disponíveis e a compra será concluída. Para finalizar, o usuário receberá os dados da compra. 
 2. **Locação** - Usuário seleciona o produto desejado na lista de produtos disponíveis, clicando no botão LOCAR em destaque na interface. Logo após, o produto é adicionado na aba locação que pode ser acessado livremente pelo usuário. Na aba locação, o usuário recebera as informações de locação de livros, tais como preço e tempo disponível, e deverá concluir o processo na mesma aba. Logo após, o item será removido da lista de produtos disponíveis e a locação será finalizada. O usuário então receberá os dados da locação. 
-3. **Verificar Disponibilidade** -
+3. **Verificar Disponibilidade** - O usuário deverá procurar pelo item desejado na aba de produtos. Caso o produto não esteja disponível, então o usuário receberá um aviso que este encontra-se em falta. Se o produto  
 4. ****
 
 
