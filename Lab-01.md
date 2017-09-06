@@ -58,7 +58,15 @@ A aplicação contará com uma interface com recursos tais como: Consultar o ace
 
 **Garantia de sucesso** - Geração do boleto após a compra;
 
-Usuário seleciona o produto desejado na lista de produtos disponíveis, clicando no botão COMPRAR em destaque na interface. Logo após, o produto é adicionado no carro de compras que pode ser acessado livremente pelo usuário. Na aba do carro de comprar, o usuário selecionará a opção concluir compras. Logo após, o item será removido da lista de produtos disponíveis e a compra será concluída. Para finalizar, o usuário receberá os dados da compra. 
+**Cenário de sucesso principal** - O usuário  recebe os dados da compra ao finaliza-la;
+
+**Extensões** - Produto ficar indisponível durante o processo da compra;
+
+         Usuário seleciona o produto desejado na lista de produtos disponíveis, clicando no botão COMPRAR em destaque na interface.
+         Logo após, o produto é adicionado no carro de compras que pode ser acessado livremente pelo usuário na interface. Na aba do carrinho de compras, o usuário selecionará a opção concluir compras. É necessário a confirmação do usuário o formato do produto, que será versão física ou digital.
+         No caso do usuário optar pela versão física, será necessário informar os detalhes do local de entrega. No caso da versão digital, o usuário deverá efetuar o login antes da confirmação da compra.
+         Logo após, o item será removido da lista de produtos disponíveis e a compra será concluída, gerando um boleto online onde listará os detalhes da compra.      
+   
 2. **Locação** - Usuário seleciona o produto desejado na lista de produtos disponíveis, clicando no botão LOCAR em destaque na interface. Logo após, o produto é adicionado na aba locação que pode ser acessado livremente pelo usuário. Na aba locação, o usuário recebera as informações de locação de livros, tais como preço e tempo disponível, e deverá concluir o processo na mesma aba. Logo após, o item será removido da lista de produtos disponíveis e a locação será finalizada. O usuário então receberá os dados da locação. 
 3. **Verificar Disponibilidade** - O usuário deverá procurar pelo item desejado na aba de produtos. Caso o produto não esteja disponível, então o usuário receberá um aviso que este encontra-se em falta. Se o produto  
 4. ****
