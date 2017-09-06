@@ -64,9 +64,9 @@ A aplicação contará com uma interface com recursos tais como: Consultar o ace
 
 O usuário deverá procurar pelo produto desejado no campo de busca, e será redirecionado para a página do livro, onde encontrará os detalhes do produto desejado.
 
-Usuário seleciona o produto desejado na lista de produtos disponíveis, clicando no botão COMPRAR em destaque na interface.
+Usuário seleciona o produto desejado na lista de produtos disponíveis, clicando no botão ADICIONAR AO CARRINHO em destaque na interface.
 
-Logo após, o produto é adicionado no carro de compras que pode ser acessado livremente pelo usuário na interface. Na aba do carrinho de compras, o usuário selecionará a opção concluir compras. É necessário a confirmação do usuário o formato do produto, que será versão física ou digital.
+Logo após, o produto é adicionado no carro de compras que pode ser acessado livremente pelo usuário na interface. Na aba do carrinho de compras, o usuário selecionará a opção concluir compras. É necessário a confirmação do usuário sobre o formato do produto, que será versão física ou digital.
 
 No caso do usuário optar pela versão física, será necessário informar os detalhes do local de entrega. No caso da versão digital, o usuário deverá efetuar o login antes da confirmação da compra.
 
