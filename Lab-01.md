@@ -48,12 +48,14 @@ A aplicação contará com uma interface com recursos tais como: Consultar o ace
 ## Casos de Uso
 
 * Completo
-1. **Realização de compra** - Usuário seleciona
-2. **Locação**
-3. **Verificar Disponibilidade**
+1. **Realização de compra** - Usuário seleciona o produto desejado na lista de produtos disponíveis, clicando no botão COMPRAR em destaque na interface. Logo após, o produto é adicionado no carro de compras que pode ser acessado livremente pelo usuário. Na aba do carro de comprar, o usuário selecionará a opção concluir compras. Logo após, o item será removido da lista de produtos disponíveis e a compra será concluída. Para finalizar, o usuário receberá os dados da compra. 
+2. **Locação** - Usuário seleciona o produto desejado na lista de produtos disponíveis, clicando no botão LOCAR em destaque na interface. Logo após, o produto é adicionado na aba locação que pode ser acessado livremente pelo usuário. Na aba locação, o usuário recebera as informações de locação de livros, tais como preço e tempo disponível, e deverá concluir o processo na mesma aba. Logo após, o item será removido da lista de produtos disponíveis e a locação será finalizada. O usuário então receberá os dados da locação. 
+3. **Verificar Disponibilidade** -
 4. ****
 
-<img>https://www.spreadshirt.com/image-server/v1/mp/designs/1006336593,width=178,height=178/substitute-shinigami-symbol.png</img>
+
+
+
 
 ## Cronograma
 * Interação 1 - Conceitos Básicos(06/09/2017) - (11/10/2017)
