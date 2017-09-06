@@ -56,4 +56,4 @@ A aplicação contará com uma interface com recursos tais como: Consultar o ace
 ## Cronograma
 * Interação 1 - Conceitos Básicos(06/09/2017) - (11/10/2017)
 * Interação 2 - Mais Padrões(12/10/2017) - (15/11/2017)
-* Interação 3 - Tópicos Intermediários(16/11/2017) - (15/12/2017) > Olhar a data de término da disciplina <
+* Interação 3 - Tópicos Intermediários(16/11/2017) - (15/12/2017) > Olhar a data de término da disciplina
