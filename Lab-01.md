@@ -48,9 +48,9 @@ A aplicação contará com uma interface com recursos tais como: Consultar o ace
 ## Casos de Uso
 
 * Completo
-1. Realização de compra
-2. Locação
-3. Verificar Disponibilidade
+1. **Realização de compra** - 
+2. **Locação**
+3. **Verificar Disponibilidade**
 4. 
 
 ## Cronograma
