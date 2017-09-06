@@ -42,7 +42,7 @@ A aplicação contará com uma interface com recursos tais como: Consultar o ace
 ## Glossário
 
 ## Lista de Riscos
-* Atraso do projeto por indisponibilidade de algum integrante que desempenha alguma tarefa específica no projeto.
+* Atraso do projeto por indisponibilidade de algum integrante que desempenha alguma tarefa específica.
 * 
 
 ## Casos de Uso
