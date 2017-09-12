@@ -83,7 +83,7 @@ Logo após, o item será removido da lista de produtos disponíveis e a compra s
 
 **Garantia de sucesso** - Geração do boleto após alocá-lo;
 
-**Extensões** - 
+**Extensões**
 
 a)Produto ficar indisponível durante o processo de alocação;
 
@@ -95,22 +95,22 @@ b)Risco de queda do servidor, por conta do alto fluxo de usuários;
 
 c)O usuário  recebe os dados da confirmação de alocação ao finaliza-la;
 
-**Cenário de Sucesso Principal** -  
+**Cenário de Sucesso Principal** 
 1.Usuário seleciona o produto desejado na lista de produtos disponíveis, clicando no botão LOCAR em destaque na interface.
 
 2.Logo após, o produto é adicionado na aba locação que pode ser acessado livremente pelo usuário. Na aba locação, o usuário recebera as informações de locação de livros, tais como preço e tempo disponível, e deverá concluir o processo na mesma aba.
  
 3.O item será removido da lista de produtos disponíveis e a locação será finalizada. O usuário então receberá os dados da locação.
 
-**Lista de Variantes** - 
+**Lista de Variantes**
 
 1.O usuário pode dar como entrada nome do livro para busca, e a entrada de dados bancária no fechamento da alocação; 
 
 
 
-**3. Verificar Disponibilidade** - O usuário deverá procurar pelo item desejado na aba de produtos. Caso o produto não esteja disponível, então o usuário receberá um aviso que este encontra-se em falta.
- 
-4.
+**3. Verificar Disponibilidade**
+
+O usuário deverá procurar pelo item desejado na aba de produtos. Caso o produto não esteja disponível, então o usuário receberá um aviso que este encontra-se em falta.
 
 
 
