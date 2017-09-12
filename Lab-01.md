@@ -95,7 +95,8 @@ b)Risco de queda do servidor, por conta do alto fluxo de usuários;
 
 c)O usuário  recebe os dados da confirmação de alocação ao finaliza-la;
 
-**Cenário de Sucesso Principal** 
+**Cenário de Sucesso Principal**
+ 
 1.Usuário seleciona o produto desejado na lista de produtos disponíveis, clicando no botão LOCAR em destaque na interface.
 
 2.Logo após, o produto é adicionado na aba locação que pode ser acessado livremente pelo usuário. Na aba locação, o usuário recebera as informações de locação de livros, tais como preço e tempo disponível, e deverá concluir o processo na mesma aba.
@@ -108,7 +109,7 @@ c)O usuário  recebe os dados da confirmação de alocação ao finaliza-la;
 
 
 
-**3. Verificar Disponibilidade**
+**3.Verificar Disponibilidade**
 
 O usuário deverá procurar pelo item desejado na aba de produtos. Caso o produto não esteja disponível, então o usuário receberá um aviso que este encontra-se em falta.
 
