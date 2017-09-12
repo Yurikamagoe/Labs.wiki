@@ -85,7 +85,17 @@ Logo após, o item será removido da lista de produtos disponíveis e a compra s
 
 **Cenário de sucesso principal** - O usuário  recebe os dados da confirmação de alocação ao finaliza-la;
 
-**Extensões** - Produto ficar indisponível durante o processo de alocação;
+**Extensões** - 
+
+a)Produto ficar indisponível durante o processo de alocação;
+
+1.Nesse caso o cliente deve aguardar até que o estoque do produto seja reabastecido;
+
+b)Risco de queda do servidor, por conta do alto fluxo de usuários;
+
+2.O sistema irá fornecer uma mensagem de sobrecarga e irá reiniciar, sendo que a operação de alocação do usuário será salva;
+
+c)
 
 **Cenário de Sucesso Principal** -  
 1.Usuário seleciona o produto desejado na lista de produtos disponíveis, clicando no botão LOCAR em destaque na interface.
