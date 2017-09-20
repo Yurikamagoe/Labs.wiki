@@ -149,6 +149,9 @@ O usuário deverá procurar pelo item desejado na aba de produtos. Caso o produt
 *- Catálogo de compra, catálogo de locação.*
 
 
+**10.Contêiner de coisas**
+*- Carrinho de compras*
+
 ## Cronograma
 * Interação 1 - Conceitos Básicos(06/09/2017) - (11/10/2017)
 * Interação 2 - Mais Padrões(12/10/2017) - (15/11/2017)
