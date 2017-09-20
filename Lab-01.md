@@ -123,8 +123,10 @@ O usuário deverá procurar pelo item desejado na aba de produtos. Caso o produt
 **2.Transações de linhas de item**
 *- Selecionar livro por edição*
 
-**3.Produtos ou serviços relacionados com transação ou com linha de item de transação** 
+**3.Produtos ou serviços relacionados com transação ou com linha de item de transação** - Livros.
 
+
+**4.Onde a transação é registrada** - :smile_cat: 
 
 ## Cronograma
 * Interação 1 - Conceitos Básicos(06/09/2017) - (11/10/2017)
