@@ -127,7 +127,7 @@ O usuário deverá procurar pelo item desejado na aba de produtos. Caso o produt
 *- Livros.*
 
 
-**4.Onde a transação é registrada** 
+**4.Local da transação** 
 *- Em qualquer lugar onde o usuário possa acessar ao aplicativo.* 
 
 
@@ -135,7 +135,18 @@ O usuário deverá procurar pelo item desejado na aba de produtos. Caso o produt
 *- Cliente, loja.*
 
 
-**6.**
+**6.Eventos notáveis, cuja hora e local geralmente precisam ser lembrados **
+*- Compra, locação*
+
+
+**7.Objetos físicos**
+*- Livro.*
+
+**8.Descrição de coisas**
+*- Detalhes do livro, detalhes da locação, detalhes da compra.*
+
+**9.Catálogos**
+*- Catálogo de produtos para compra, catálogo de produtos para locação.*
 
 ## Cronograma
 * Interação 1 - Conceitos Básicos(06/09/2017) - (11/10/2017)
