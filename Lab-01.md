@@ -126,7 +126,7 @@ O usuário deverá procurar pelo item desejado na aba de produtos. Caso o produt
 **3.Produtos ou serviços relacionados com transação ou com linha de item de transação** - Livros.
 
 
-**4.Onde a transação é registrada** - :smile_cat: 
+**4.Onde a transação é registrada** - Em qualquer lugar, onde o usuário possa acessar ao aplicativo. 
 
 ## Cronograma
 * Interação 1 - Conceitos Básicos(06/09/2017) - (11/10/2017)
