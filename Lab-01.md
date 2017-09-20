@@ -8,7 +8,7 @@
 * experiência no mercado de trabalho na área de vendas
 ***
 2. **Lucas Levi** - Analise de requisitos, programação e integração
-* Idade: 18 anos
+* Idade: 19 anos
 * 4° período do curso de Ciências da Computação
 * programação em Java, C e PHP
 * programação web
@@ -147,6 +147,7 @@ O usuário deverá procurar pelo item desejado na aba de produtos. Caso o produt
 
 **9.Catálogos**
 *- Catálogo de produtos para compra, catálogo de produtos para locação.*
+
 
 ## Cronograma
 * Interação 1 - Conceitos Básicos(06/09/2017) - (11/10/2017)
