@@ -116,8 +116,8 @@ O usuário deverá procurar pelo item desejado na aba de produtos. Caso o produt
 ## Modelos de Domínio
 **Lista de Categorias**
 
-
 **1. Transações de Negócio**
+*- Venda de livros, locação de livros.*
 
 
 ## Cronograma
