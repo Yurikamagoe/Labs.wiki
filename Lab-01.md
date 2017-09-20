@@ -113,7 +113,7 @@ c)O usuário  recebe os dados da confirmação de alocação ao finaliza-la;
 
 O usuário deverá procurar pelo item desejado na aba de produtos. Caso o produto não esteja disponível, então o usuário receberá um aviso que este encontra-se em falta.
 
-##Modelos de Domínio
+## Modelos de Domínio
 **Lista de Categorias**
 
 
