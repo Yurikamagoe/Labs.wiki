@@ -117,18 +117,18 @@ O usuário deverá procurar pelo item desejado na aba de produtos. Caso o produt
 **Lista de Categorias**
 
 **1.Transações de Negócio**
-*- Compra de livros, locação de livros.*
+*- Compra, aluguel.*
 
 
 **2.Transações de linhas de item**
-*- Selecionar livro por edição*
+*- Livro*
 
 **3.Produtos ou serviços relacionados com transação ou com linha de item de transação** 
 *- Livros.*
 
 
 **4.Local da transação** 
-*- Em qualquer lugar onde o usuário possa acessar ao aplicativo.* 
+*- Internet, loja.* 
 
 
 **5.Papéis de pessoas ou organizações relacionadas à transação; atores no caso de uso**
@@ -146,7 +146,7 @@ O usuário deverá procurar pelo item desejado na aba de produtos. Caso o produt
 *- Detalhes do livro, detalhes da locação, detalhes da compra.*
 
 **9.Catálogos**
-*- Catálogo de produtos para compra, catálogo de produtos para locação.*
+*- Catálogo de compra, catálogo de locação.*
 
 
 ## Cronograma
