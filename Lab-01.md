@@ -154,7 +154,7 @@ O usuário deverá procurar pelo item desejado na aba de produtos. Caso o produt
 
 
 **11.Outros sistemas colaboradores**
-*- Autorização de pagamento, Operador do cartão*
+*- Autorização de pagamento, operador do cartão* :top: :top: :top: 
 
 ## Cronograma
 * Interação 1 - Conceitos Básicos(06/09/2017) - (11/10/2017)
