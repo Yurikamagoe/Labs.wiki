@@ -135,7 +135,7 @@ O usuário deverá procurar pelo item desejado na aba de produtos. Caso o produt
 *- Cliente, loja.*
 
 
-**6.Eventos notáveis, cuja hora e local geralmente precisam ser lembrados **
+**6.Eventos notáveis, cuja hora e local geralmente precisam ser lembrados**
 *- Compra, locação*
 
 
