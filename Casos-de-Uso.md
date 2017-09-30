@@ -1,4 +1,6 @@
-# 1.Realização de compra
+# Casos de Uso Completo
+
+## 1.Realização de compra
 
 **Ator Principal** - Usuário;
 
@@ -23,7 +25,7 @@ No caso do usuário optar pela versão física, será necessário informar os de
 Logo após, o item será removido da lista de produtos disponíveis e a compra será concluída, gerando um boleto online onde listará os detalhes da compra.
       
    
-# 2. Locação
+## 2. Locação
 
 **Ator Principal** - Usuário;
 
@@ -57,6 +59,8 @@ c)O usuário  recebe os dados da confirmação de alocação ao finaliza-la;
 
 1.O usuário pode dar como entrada nome do livro para busca, e a entrada de dados bancária no fechamento da alocação; 
 
-3.Verificar Disponibilidade**
+# Casos de Uso Resumidos
+
+1.Verificar Disponibilidade**
 
 O usuário deverá procurar pelo item desejado na aba de produtos. Caso o produto não esteja disponível, então o usuário receberá um aviso que este encontra-se em falta.
