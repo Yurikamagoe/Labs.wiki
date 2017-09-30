@@ -4,9 +4,9 @@
 
 * ## [Casos de Uso](https://github.com/Yurikamagoe/Labs/wiki/Casos-de-Uso)
 
-* ## [Modelo de Domínio](https://github.com/Yurikamagoe/Labs/wiki/Modelo-de-Dom%C3%ADnio)
-
 * ## [Outros Requisitos](https://github.com/Yurikamagoe/Labs/wiki/Outros-Requisitos)
+
+* ##
 
 ## Cronograma
 * Interação 1 - (06/09/2017) - (11/10/2017)
