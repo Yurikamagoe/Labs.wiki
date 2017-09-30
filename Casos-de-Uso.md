@@ -1,5 +1,3 @@
-* Completo
-
 # 1.Realização de compra
 
 **Ator Principal** - Usuário;
