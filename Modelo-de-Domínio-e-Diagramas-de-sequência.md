@@ -44,3 +44,7 @@
 
 **12.Registro de finanças**
 *- Nota fiscal eletrônica, recibo*
+
+## Modelo de Domínio do Projeto
+
+# Diagramas de Sequência
