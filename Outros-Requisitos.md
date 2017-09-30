@@ -4,4 +4,6 @@
 
 ## Glossário 
 
-## Visão, Regras de Domínio
+## Visão
+
+## Regras de Domínio
