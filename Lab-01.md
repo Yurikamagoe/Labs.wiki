@@ -1,3 +1,5 @@
+[llala](https://github.com/Yurikamagoe/Labs/wiki)
+
 # 1-Fase de Concepção(Informações básicas)
 >
 ## Integrantes do grupo:
