@@ -1,0 +1,35 @@
+## Integrantes do grupo:
+1.  **Elton Rodrigues** - Analise de requisitos, programação e integração
+* Idade: 21 anos
+* 4° período do curso de Ciências da Computação
+* programação em Java e C
+* experiência no mercado de trabalho na área de vendas
+***
+2. **Lucas Levi** - Analise de requisitos, programação e integração
+* Idade: 19 anos
+* 4° período do curso de Ciências da Computação
+* programação em Java, C e PHP
+* programação web
+***
+3. **Thalysson Silveira** - Analise de requisitos, programação e integração
+* Idade: 20 anos
+* 4° período do curso de Ciências da Computação
+* programação em Java e C
+* experiência de trabalho na área de informatica e experiência jurídica
+***
+4. **Yuri Kamagoe** - Analise de requisitos, programação e integração
+* Idade: 20 anos
+* 4° período do curso de Ciências da Computação
+* programação em Java e C
+* experiência em docência matemática
+
+## Cliente
+Biblioteca Soul Society, que requisitou serviços para a criação de uma aplicação que gerencie reservas e compras de livros em geral.
+
+## Usuário
+Público em geral que deseja comprar e reservar livros da biblioteca Soul Society, com idade variada.
+
+## Visão de Negócio
+
+A aplicação ajudará o gerenciamento de vendas e reservas de livros da biblioteca Soul Society, como também facilitará o acesso e compra para os usuários. A aplicação será desenvolvida para web e aplicativo para o windows.
+A aplicação contará com uma interface com recursos tais como: Consultar o acervo da biblioteca, opções de pesquisa avançado, reservar e comprar livros online, verificar disponibilidade de livros em estoque, verificar informações de autor e datas de lançamento. 
