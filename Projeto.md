@@ -1,6 +1,3 @@
-
-# 1-Fase de Concepção(Informações básicas)
-
 ## [Fase de Concepção](https://github.com/Yurikamagoe/Labs/wiki/Fase-de-Concep%C3%A7%C3%A3o)
 
 ## Restrições: 
