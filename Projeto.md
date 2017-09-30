@@ -1,13 +1,5 @@
 ## [Fase de Concepção](https://github.com/Yurikamagoe/Labs/wiki/Fase-de-Concep%C3%A7%C3%A3o)
 
-
-
-## Glossário
-
-## Lista de Riscos
-* Atraso do projeto por indisponibilidade de algum integrante que desempenha alguma tarefa específica. 
-
-
 ## [Casos de Uso](https://github.com/Yurikamagoe/Labs/wiki/Casos-de-Uso)
 
 ## [Modelo de Domínio](https://github.com/Yurikamagoe/Labs/wiki/Modelo-de-Dom%C3%ADnio)
