@@ -6,7 +6,7 @@
 
 * ## [Outros Requisitos](https://github.com/Yurikamagoe/Labs/wiki/Outros-Requisitos)
 
-* ##
+* ## [Modelo de Domínio e Diagrama de Sequência](https://github.com/Yurikamagoe/Labs/wiki/Modelo-de-Dom%C3%ADnio-e-Diagramas-de-sequ%C3%AAncia)
 
 ## Cronograma
 * Interação 1 - (06/09/2017) - (11/10/2017)
