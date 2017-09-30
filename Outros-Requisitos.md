@@ -8,7 +8,7 @@
 
 ## Regras de Domínio
 
-# Lista de Categorias
+### Lista de Categorias
 
 **1.Transações de Negócio**
 *- Compra, aluguel.*
