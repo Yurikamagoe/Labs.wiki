@@ -36,3 +36,6 @@ A aplicação contará com uma interface com recursos tais como: Consultar o ace
 
 ## Restrições: 
 * Geográfica - Apenas para usuários da localidade da biblioteca Soul Society.
+
+## Lista de Riscos
+* Atraso do projeto por indisponibilidade de algum integrante que desempenha alguma tarefa específica. 
