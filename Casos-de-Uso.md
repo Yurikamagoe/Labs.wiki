@@ -59,3 +59,6 @@ c)O usuário  recebe os dados da confirmação de alocação ao finaliza-la;
 
 1.O usuário pode dar como entrada nome do livro para busca, e a entrada de dados bancária no fechamento da alocação; 
 
+3.Verificar Disponibilidade**
+
+O usuário deverá procurar pelo item desejado na aba de produtos. Caso o produto não esteja disponível, então o usuário receberá um aviso que este encontra-se em falta.
