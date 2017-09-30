@@ -1,6 +1,6 @@
 * Completo
 
-**1.Realização de compra**
+# 1.Realização de compra
 
 **Ator Principal** - Usuário;
 
@@ -25,7 +25,7 @@ No caso do usuário optar pela versão física, será necessário informar os de
 Logo após, o item será removido da lista de produtos disponíveis e a compra será concluída, gerando um boleto online onde listará os detalhes da compra.
       
    
-**2. Locação**
+# 2. Locação
 
 **Ator Principal** - Usuário;
 
