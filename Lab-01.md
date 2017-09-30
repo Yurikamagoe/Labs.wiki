@@ -46,14 +46,9 @@ A aplicação contará com uma interface com recursos tais como: Consultar o ace
 ## Lista de Riscos
 * Atraso do projeto por indisponibilidade de algum integrante que desempenha alguma tarefa específica. 
 
-## Casos de Uso
 
+[* Casos de Uso](https://github.com/Yurikamagoe/Labs/wiki/Casos-de-Uso)
 
-
-
-**3.Verificar Disponibilidade**
-
-O usuário deverá procurar pelo item desejado na aba de produtos. Caso o produto não esteja disponível, então o usuário receberá um aviso que este encontra-se em falta.
 
 ## Modelos de Domínio
 **Lista de Categorias**
