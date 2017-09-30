@@ -1,6 +1,6 @@
 # Casos de Uso Completo
 
-## 1.Realização de compra
+## 1. Realização de compra
 
 **Ator Principal** - Usuário;
 
