@@ -46,7 +46,7 @@ A aplicação contará com uma interface com recursos tais como: Consultar o ace
 * Atraso do projeto por indisponibilidade de algum integrante que desempenha alguma tarefa específica. 
 
 
-* [Casos de Uso](https://github.com/Yurikamagoe/Labs/wiki/Casos-de-Uso)
+## [Casos de Uso](https://github.com/Yurikamagoe/Labs/wiki/Casos-de-Uso)
 
 ## Modelos de Domínio
 **Lista de Categorias**
