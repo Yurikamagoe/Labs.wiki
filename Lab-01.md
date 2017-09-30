@@ -46,55 +46,9 @@ A aplicação contará com uma interface com recursos tais como: Consultar o ace
 * Atraso do projeto por indisponibilidade de algum integrante que desempenha alguma tarefa específica. 
 
 
-* ## [Casos de Uso](https://github.com/Yurikamagoe/Labs/wiki/Casos-de-Uso)
+## [Casos de Uso](https://github.com/Yurikamagoe/Labs/wiki/Casos-de-Uso)
 
-## Modelos de Domínio
-**Lista de Categorias**
-
-**1.Transações de Negócio**
-*- Compra, aluguel.*
-
-
-**2.Transações de linhas de item**
-*- Livro*
-
-**3.Produtos ou serviços relacionados com transação ou com linha de item de transação** 
-*- Livros.*
-
-
-**4.Local da transação** 
-*- Internet, loja.* 
-
-
-**5.Papéis de pessoas ou organizações relacionadas à transação; atores no caso de uso**
-*- Cliente, loja.*
-
-
-**6.Eventos notáveis, cuja hora e local geralmente precisam ser lembrados**
-*- Compra, locação*
-
-
-**7.Objetos físicos**
-*- Livro.*
-
-**8.Descrição de coisas**
-*- Detalhes do livro, detalhes da locação, detalhes da compra.*
-
-**9.Catálogos**
-*- Catálogo de compra, catálogo de locação.*
-
-
-**10.Contêiner de coisas**
-*- Carrinho de compras*
-
-
-**11.Outros sistemas colaboradores**
-*- Autorização de pagamento, operador do cartão* 
-
-
-**12.Registro de finanças**
-*- Nota fiscal eletrônica, recibo*
-
+## [Modelo de Domínio](https://github.com/Yurikamagoe/Labs/wiki/Modelo-de-Dom%C3%ADnio)
 
 ## Cronograma
 * Interação 1 - Conceitos Básicos(06/09/2017) - (11/10/2017)
