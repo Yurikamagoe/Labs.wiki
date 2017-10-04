@@ -48,3 +48,7 @@
 ## Modelo de Domínio do Projeto
 
 # Diagramas de Sequência
+
+## Venda
+
+![Venda](https://i.imgur.com/DZZ0UQ7.jpg)
