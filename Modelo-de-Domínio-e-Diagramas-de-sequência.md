@@ -52,3 +52,7 @@
 ## Venda
 
 ![Venda](https://i.imgur.com/DZZ0UQ7.jpg)
+
+## Alocação
+
+![Alocação](https://i.imgur.com/ZfkFPmd.jpg)
