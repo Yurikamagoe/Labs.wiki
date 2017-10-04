@@ -89,6 +89,40 @@ b) Risco de queda do servidor, por conta do alto fluxo de usuários;
 
 4. Caso o item já exista em estoque, não será necessário informar novamente os dados. O usuário deverá escolher a opção de "Item Já Cadastrado", e será pedido apenas o código único do livro. Após ser informado o código, o número do item em estoque será atualizado para a quantidade atual.
 
+
+## 4. Cadastrar Fornecedor
+
+**Ator Principal** - Gerência;
+
+**Interessados e Interesses** - Gerência, ampliar negócio;
+
+**Pré-condições** - Ter dados cadastrais do Fornecerdor;
+
+**Garantia de sucesso** - Lista de fornecedores é atualizada;
+
+**Extensões**
+
+a) Fornecedor não ser cadastrado.
+
+1. Caso o usuário da Gerência informar dados como CNPJ da Fornecedora erroneamente, será acusado que há dados incorretos, sendo necessário a correção.
+
+b) Risco de queda do servidor, por conta do alto fluxo de usuário.
+
+2. O sistema irá fornecer uma mensagem de sobrecarga e irá reiniciar, sendo que a operação terá que ser refeita;
+
+**Cenário de Sucesso Principal**
+
+1. O usuário da Gerência terá acesso do cadastro de Fornecedores, que só é disponível quando o mesmo estiver logado e sua conta tiver as credenciais de Gerência.
+
+2. Para cadastrar um Fornecedor, o usuário deverá ir na aba Cadastra Fornecedor, que se encontrará na página principal. Logo após, o usuário deverá informar os dados principais do Fornecedor a ser cadastrado, tais como nome, CNPJ da empresa, endereço e meios de contato para o Fornecedor.
+ 
+3. Quando todos os requisitos de informações forem informados corretamente, será criado um vinculo com o fornecedor e a lista de fornecedores será atualizada com o novo Fornecedor
+
+4. Caso o Fornecedor já tenha um vínculo com a biblioteca, será acusado que o fornecedor já existe no sistema, e perguntará se o usuário deseja alterar as informações do Fornecedor.
+
+5. Caso seja escolhido a alteração de dados do Fornecedor, as informações do Fornecedor já estarão completadas, mas com a permissão para edição.
+
+
 # Casos de Uso Resumidos
 
 1. Verificar Disponibilidade**
