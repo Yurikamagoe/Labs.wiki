@@ -8,7 +8,7 @@
 
 * ## [Modelo de Domínio e Diagrama de Sequência](https://github.com/Yurikamagoe/Labs/wiki/Modelo-de-Dom%C3%ADnio-e-Diagramas-de-sequ%C3%AAncia)
 
-* ## 
+* ## [Diagrama de Comunicação](https://github.com/Yurikamagoe/Labs/wiki/Diagramas-de-Comunica%C3%A7%C3%A3o)
 
 ## Cronograma
 * Interação 1 - (06/09/2017) - (11/10/2017)
