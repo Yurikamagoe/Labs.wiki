@@ -59,6 +59,36 @@ c)O usuário  recebe os dados da confirmação de alocação ao finaliza-la;
 
 1.O usuário pode dar como entrada nome do livro para busca, e a entrada de dados bancária no fechamento da alocação; 
 
+## 3. Cadastrar Livro
+
+**Ator Principal** - Gerência;
+
+**Interessados e Interesses** - Gerência, repor repositório;
+
+**Pré-condições** - Ter acesso a uma conta de Gerência, possuir dados do livro a ser cadastrado;
+
+**Garantia de sucesso** - Quantidade do item cadastrado é atualizado;
+
+**Extensões**
+
+a)Produto não ser cadastrado;
+
+1.Caso ocorra um erro no cadastro, a Gerência deve verificar os dados do item e corrigi-los;
+
+b)Risco de queda do servidor, por conta do alto fluxo de usuários;
+
+2.O sistema irá fornecer uma mensagem de sobrecarga e irá reiniciar, sendo que a operação terá que ser refeita;
+
+**Cenário de Sucesso Principal**
+
+1.O usuário da Gerência terá acesso da edição do estoque, que só é disponível quando o mesmo estiver logado e sua conta tiver as credenciais de Gerência.
+
+2.Para cadastrar um item, o usuário deverá ir na aba Cadastra Item, que se encontrará na página principal. Logo após, o usuário deverá informar os dados principais do livro a ser cadastrado, tais como nome, nome do autor, ano, código único do livro e uma sinopse.
+ 
+3.Quando todos os requisitos de informações forem informados corretamente, o item será adicionado imediatamente a lista de produtos disponíveis.
+
+4.Caso o item já exista em estoque, não será necessário informar novamente os dados. O usuário deverá escolher a opção de "Item Já Cadastrado", e será pedido apenas o código único do livro. Após ser informado o código, o número do item em estoque será atualizado para a quantidade atual.
+
 # Casos de Uso Resumidos
 
 1.Verificar Disponibilidade**
