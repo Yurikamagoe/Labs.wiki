@@ -37,27 +37,27 @@ Logo após, o item será removido da lista de produtos disponíveis e a compra s
 
 **Extensões**
 
-a)Produto ficar indisponível durante o processo de alocação;
+a) Produto ficar indisponível durante o processo de alocação;
 
-1.Nesse caso o cliente deve aguardar até que o estoque do produto seja reabastecido;
+1. Nesse caso o cliente deve aguardar até que o estoque do produto seja reabastecido;
 
-b)Risco de queda do servidor, por conta do alto fluxo de usuários;
+b) Risco de queda do servidor, por conta do alto fluxo de usuários;
 
-2.O sistema irá fornecer uma mensagem de sobrecarga e irá reiniciar, sendo que a operação de alocação do usuário será salva;
+2. O sistema irá fornecer uma mensagem de sobrecarga e irá reiniciar, sendo que a operação de alocação do usuário será salva;
 
-c)O usuário  recebe os dados da confirmação de alocação ao finaliza-la;
+c) O usuário  recebe os dados da confirmação de alocação ao finaliza-la;
 
 **Cenário de Sucesso Principal**
  
-1.Usuário seleciona o produto desejado na lista de produtos disponíveis, clicando no botão LOCAR em destaque na interface.
+1. Usuário seleciona o produto desejado na lista de produtos disponíveis, clicando no botão LOCAR em destaque na interface.
 
-2.Logo após, o produto é adicionado na aba locação que pode ser acessado livremente pelo usuário. Na aba locação, o usuário recebera as informações de locação de livros, tais como preço e tempo disponível, e deverá concluir o processo na mesma aba.
+2. Logo após, o produto é adicionado na aba locação que pode ser acessado livremente pelo usuário. Na aba locação, o usuário recebera as informações de locação de livros, tais como preço e tempo disponível, e deverá concluir o processo na mesma aba.
  
-3.O item será removido da lista de produtos disponíveis e a locação será finalizada. O usuário então receberá os dados da locação.
+3. O item será removido da lista de produtos disponíveis e a locação será finalizada. O usuário então receberá os dados da locação.
 
 **Lista de Variantes**
 
-1.O usuário pode dar como entrada nome do livro para busca, e a entrada de dados bancária no fechamento da alocação; 
+1. O usuário pode dar como entrada nome do livro para busca, e a entrada de dados bancária no fechamento da alocação; 
 
 ## 3. Cadastrar Livro
 
@@ -71,26 +71,26 @@ c)O usuário  recebe os dados da confirmação de alocação ao finaliza-la;
 
 **Extensões**
 
-a)Produto não ser cadastrado;
+a) Produto não ser cadastrado;
 
-1.Caso ocorra um erro no cadastro, a Gerência deve verificar os dados do item e corrigi-los;
+1. Caso ocorra um erro no cadastro, a Gerência deve verificar os dados do item e corrigi-los;
 
-b)Risco de queda do servidor, por conta do alto fluxo de usuários;
+b) Risco de queda do servidor, por conta do alto fluxo de usuários;
 
-2.O sistema irá fornecer uma mensagem de sobrecarga e irá reiniciar, sendo que a operação terá que ser refeita;
+2. O sistema irá fornecer uma mensagem de sobrecarga e irá reiniciar, sendo que a operação terá que ser refeita;
 
 **Cenário de Sucesso Principal**
 
-1.O usuário da Gerência terá acesso da edição do estoque, que só é disponível quando o mesmo estiver logado e sua conta tiver as credenciais de Gerência.
+1. O usuário da Gerência terá acesso da edição do estoque, que só é disponível quando o mesmo estiver logado e sua conta tiver as credenciais de Gerência.
 
-2.Para cadastrar um item, o usuário deverá ir na aba Cadastra Item, que se encontrará na página principal. Logo após, o usuário deverá informar os dados principais do livro a ser cadastrado, tais como nome, nome do autor, ano, código único do livro e uma sinopse.
+2. Para cadastrar um item, o usuário deverá ir na aba Cadastra Item, que se encontrará na página principal. Logo após, o usuário deverá informar os dados principais do livro a ser cadastrado, tais como nome, nome do autor, ano, código único do livro e uma sinopse.
  
-3.Quando todos os requisitos de informações forem informados corretamente, o item será adicionado imediatamente a lista de produtos disponíveis.
+3. Quando todos os requisitos de informações forem informados corretamente, o item será adicionado imediatamente a lista de produtos disponíveis.
 
-4.Caso o item já exista em estoque, não será necessário informar novamente os dados. O usuário deverá escolher a opção de "Item Já Cadastrado", e será pedido apenas o código único do livro. Após ser informado o código, o número do item em estoque será atualizado para a quantidade atual.
+4. Caso o item já exista em estoque, não será necessário informar novamente os dados. O usuário deverá escolher a opção de "Item Já Cadastrado", e será pedido apenas o código único do livro. Após ser informado o código, o número do item em estoque será atualizado para a quantidade atual.
 
 # Casos de Uso Resumidos
 
-1.Verificar Disponibilidade**
+1. Verificar Disponibilidade**
 
 O usuário deverá procurar pelo item desejado na aba de produtos. Caso o produto não esteja disponível, então o usuário receberá um aviso que este encontra-se em falta.
