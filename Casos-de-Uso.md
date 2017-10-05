@@ -124,7 +124,7 @@ b) Risco de queda do servidor, por conta do alto fluxo de usuário.
 
 # Casos de Uso Informais
 
-1- Solicitar devolução (Informal)
+## 1. Solicitar devolução
 Cenário de sucesso principal: Um cliente deseja devolver um item defeituoso. Para isso, o usuário deve ir a um posto de atendimento com os itens a serem devolvidos. O funcionário usa o sistema para registrar cada item devolvido. Após isso, o cliente recebe um comprovante de devolução.
 
 **Cenários alternativos:**
