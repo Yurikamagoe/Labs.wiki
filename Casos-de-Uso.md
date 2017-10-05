@@ -122,9 +122,27 @@ b) Risco de queda do servidor, por conta do alto fluxo de usuário.
 
 5. Caso seja escolhido a alteração de dados do Fornecedor, as informações do Fornecedor já estarão completadas, mas com a permissão para edição.
 
+# Casos de Uso Informais
+
+1- Solicitar devolução (Informal)
+Cenário de sucesso principal: Um cliente deseja devolver um item defeituoso. Para isso, o usuário deve ir a um posto de atendimento com os itens a serem devolvidos. O funcionário usa o sistema para registrar cada item devolvido. Após isso, o cliente recebe um comprovante de devolução.
+
+**Cenários alternativos:**
+Se o cliente pagou a crédito e a operação de reembolso é rejeitada, deve-se informar ao cliente e o reembolsar em dinheiro.
+
 
 # Casos de Uso Resumidos
 
-1. Verificar Disponibilidade**
+## 1. Verificar Disponibilidade
 
 O usuário deverá procurar pelo item desejado na aba de produtos. Caso o produto não esteja disponível, então o usuário receberá um aviso que este encontra-se em falta.
+
+
+## 2. Histórico de compras
+
+Um cliente deseja ver os produtos que já adquiriu. Para isso, deve-se ir na aba histórico de compras. Então, exibe-se a lista de todas as compras realizadas.
+
+
+## 3. Listar fornecedores
+
+Um cliente deseja ver os fornecedores que a loja tem parceria. Para isso, deve-se ir na aba de Fornecedores→Listar Fornecedores. Então, exibe-se uma lista com todos os fornecedores.
