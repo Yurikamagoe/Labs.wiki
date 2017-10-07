@@ -147,7 +147,7 @@ Se o cliente pagou a crédito e a operação de reembolso é rejeitada, deve-se 
 
 **Cenário de sucesso:** O gestor deseja deseja excluir um funcionário no sistema. Para isso, o gestor deve ir na lista de funcionários cadastrados, selecionar o desejado, e exclui-lo.
 
-**Cenário alternativo:** Se o funcionário pesquisado não for encontrado o sistema irá notificar que o mesmo não existe ou que os dados pesquisados estão incorretos.  
+**Cenário alternativo:** Se o funcionário pesquisado não for encontrado o sistema irá notificar que o mesmo não existe ou que os dados inseridos na pesquisa estão incorretos.  
 
 # Casos de Uso Resumidos
 
