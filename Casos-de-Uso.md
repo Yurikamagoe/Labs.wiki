@@ -112,7 +112,6 @@ b) Risco de queda do servidor, por conta do alto fluxo de usuário.
 
 **Cenário de Sucesso Principal**
 
-
 1. O usuário da Gerência terá acesso do cadastro de Fornecedores, que só é disponível quando o mesmo estiver logado e sua conta tiver as credenciais de Gerência.
 
 2. Para cadastrar um Fornecedor, o usuário deverá ir na aba Cadastra Fornecedor, que se encontrará na página principal. Logo após, o usuário deverá informar os dados principais do Fornecedor a ser cadastrado, tais como nome, CNPJ da empresa, endereço e meios de contato para o Fornecedor.
@@ -134,19 +133,19 @@ Se o cliente pagou a crédito e a operação de reembolso é rejeitada, deve-se 
 
 ## 2. Atualização de item cadastrado
 
-**Cenário de sucesso principal:** O gestor deseja atualizar alguma informação de algum item cadastrado no sistema.Para isso o gerente deve logar no sistema, e pesquisar o item pelo código ou nome desejado. Ao encontrá-lo, o mesmo irá ser selecioná-lo para que a determinada informação seja atualizada.
+**Cenário de sucesso principal:** O gestor deseja atualizar alguma informação de algum item cadastrado no sistema. Para isso o gerente deve logar no sistema, e pesquisar o item pelo código ou nome desejado. Ao encontrá-lo, o mesmo irá ser selecioná-lo para que a determinada informação seja atualizada.
 
-**Cenário alternativo:** Se o produto não encontrado pelo código o sistema irá notificar e será indicada uma pesquisa por nome.Caso a busca não encontre o sistema irá retornar uma mensagem de item não encontrado. 
+**Cenário alternativo:** Se o produto não encontrado pelo código o sistema irá notificar e será indicada uma pesquisa por nome. Caso item não seja encontrado o sistema irá retornar uma mensagem de item não encontrado. 
 
 ## 3. Cadastro de funcionários
 
-**Cenário de sucesso:** O gestor deseja deseja inserir um novo funcionário no sistema.Para isso, o gestor deve logar-se ao sistema e selecionar a opção para inserir o novo funcionário e em seguida colocar as sua respectivas informações. 
+**Cenário de sucesso:** O gestor deseja deseja inserir um novo funcionário no sistema. Para isso, o gestor deve logar-se ao sistema e selecionar a opção para inserir o novo funcionário e em seguida colocar as sua respectivas informações. 
 
-**Cenário alternativo:** Caso seja repassado para o sistema algum dado inválido o sistema irá exigir correção para que possa ser feira a inserção. 
+**Cenário alternativo:** Caso seja repassado para o sistema algum dado inválido o sistema irá exigir correção para que possa ser feita a inserção. 
 
 ## 4. Exclusão de funcionário
 
-**Cenário de sucesso:** O gestor deseja deseja excluir um funcionário no sistema.Para isso, o gestor deve ir na lista de funcionários cadastrados, selecionar o desejado e exclui-lo.
+**Cenário de sucesso:** O gestor deseja deseja excluir um funcionário no sistema. Para isso, o gestor deve ir na lista de funcionários cadastrados, selecionar o desejado, e exclui-lo.
 
 **Cenário alternativo:** Se o funcionário pesquisado não for encontrado o sistema irá notificar que o mesmo não existe ou que os dados pesquisados estão incorretos.  
 
