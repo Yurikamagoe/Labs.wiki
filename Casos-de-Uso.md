@@ -132,11 +132,15 @@ b) Risco de queda do servidor, por conta do alto fluxo de usuário.
 **Cenários alternativos:**
 Se o cliente pagou a crédito e a operação de reembolso é rejeitada, deve-se informar ao cliente e o reembolsar em dinheiro.
 
-## 2. Atualização de item cadastrado(Gestor)
+## 2. Atualização de item cadastrado
 
 **Cenário de sucesso principal:** O gestor deseja atualizar alguma informação de algum item cadastrado no sistema.Para isso o gerente deve logar no sistema, e pesquisar o item pelo código ou nome desejado. Ao encontrá-lo, o mesmo irá ser selecioná-lo para que a determinada informação seja atualizada.
 
-## 3. 
+## 3. Cadastro de funcionários
+
+**Cenário de sucesso:** O gestor deseja deseja inserir um novo funcionário no sistema.Para isso, o gestor deve logar-se ao sistema e selecionar a opção para inserir o novo funcionário e em seguida colocar as sua respectivas informações. 
+
+## 4. 
 
 # Casos de Uso Resumidos
 
