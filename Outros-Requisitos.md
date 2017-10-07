@@ -1,12 +1,15 @@
-## Prototipação de interfaces
+# Prototipação de interfaces
 
-[Compra]<https://i.imgur.com/YsPYPPe.jpg>
+## 1. Realização da Compra
 
-## Especificação Suplementar
+![Compra](https://i.imgur.com/YsPYPPe.jpg)
 
-## Glossário 
 
-## Visão
+# Especificação Suplementar
 
-## Regras de Domínio
+# Glossário 
+
+# Visão
+
+# Regras de Domínio
 
