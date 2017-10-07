@@ -136,11 +136,19 @@ Se o cliente pagou a crédito e a operação de reembolso é rejeitada, deve-se 
 
 **Cenário de sucesso principal:** O gestor deseja atualizar alguma informação de algum item cadastrado no sistema.Para isso o gerente deve logar no sistema, e pesquisar o item pelo código ou nome desejado. Ao encontrá-lo, o mesmo irá ser selecioná-lo para que a determinada informação seja atualizada.
 
+**Cenário alternativo:** Se o produto não encontrado pelo código o sistema irá notificar e será indicada uma pesquisa por nome.Caso a busca não encontre o sistema irá retornar uma mensagem de item não encontrado. 
+
 ## 3. Cadastro de funcionários
 
 **Cenário de sucesso:** O gestor deseja deseja inserir um novo funcionário no sistema.Para isso, o gestor deve logar-se ao sistema e selecionar a opção para inserir o novo funcionário e em seguida colocar as sua respectivas informações. 
 
-## 4. 
+**Cenário alternativo:** Caso seja repassado para o sistema algum dado inválido o sistema irá exigir correção para que possa ser feira a inserção. 
+
+## 4. Exclusão de funcionário
+
+**Cenário de sucesso:** O gestor deseja deseja excluir um funcionário no sistema.Para isso, o gestor deve ir na lista de funcionários cadastrados, selecionar o desejado e exclui-lo.
+
+**Cenário alternativo:** Se o funcionário pesquisado não for encontrado o sistema irá notificar que o mesmo não existe ou que os dados pesquisados estão incorretos.  
 
 # Casos de Uso Resumidos
 
