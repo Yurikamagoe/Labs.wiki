@@ -1,6 +1,6 @@
 ## Prototipação de interfaces
 
-[Compra](https://i.imgur.com/YsPYPPe.jpg)
+[Compra]<https://i.imgur.com/YsPYPPe.jpg>
 
 ## Especificação Suplementar
 
