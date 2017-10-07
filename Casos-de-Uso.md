@@ -112,6 +112,7 @@ b) Risco de queda do servidor, por conta do alto fluxo de usuário.
 
 **Cenário de Sucesso Principal**
 
+
 1. O usuário da Gerência terá acesso do cadastro de Fornecedores, que só é disponível quando o mesmo estiver logado e sua conta tiver as credenciais de Gerência.
 
 2. Para cadastrar um Fornecedor, o usuário deverá ir na aba Cadastra Fornecedor, que se encontrará na página principal. Logo após, o usuário deverá informar os dados principais do Fornecedor a ser cadastrado, tais como nome, CNPJ da empresa, endereço e meios de contato para o Fornecedor.
@@ -125,11 +126,17 @@ b) Risco de queda do servidor, por conta do alto fluxo de usuário.
 # Casos de Uso Informais
 
 ## 1. Solicitar devolução
+
 **Cenário de sucesso principal:** Um cliente deseja devolver um item defeituoso. Para isso, o usuário deve ir a um posto de atendimento com os itens a serem devolvidos. O funcionário usa o sistema para registrar cada item devolvido. Após isso, o cliente recebe um comprovante de devolução.
 
 **Cenários alternativos:**
 Se o cliente pagou a crédito e a operação de reembolso é rejeitada, deve-se informar ao cliente e o reembolsar em dinheiro.
 
+## 2. Atualização de item cadastrado(Gestor)
+
+**Cenário de sucesso principal:** O gestor deseja atualizar alguma informação de algum item cadastrado no sistema.Para isso o gerente deve logar no sistema, e pesquisar o item pelo código ou nome desejado. Ao encontrá-lo, o mesmo irá ser selecioná-lo para que a determinada informação seja atualizada.
+
+## 3. Atualização de item cadastrado(Gestor)
 
 # Casos de Uso Resumidos
 
