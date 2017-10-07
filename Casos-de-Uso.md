@@ -154,4 +154,6 @@ Um cliente deseja ver os produtos que já adquiriu. Para isso, deve-se ir na aba
 
 Um cliente deseja ver os fornecedores que a loja tem parceria. Para isso, deve-se ir na aba de Fornecedores→Listar Fornecedores. Então, exibe-se uma lista com todos os fornecedores.
 
-## 4. 
+## 4. Excluir item cadastrado
+
+O gestor deseja excluir algum item indesejado. Para isso o mesmo irá logar no sistema, dirigir-se aos itens cadastrados, selecionar o item, e ir na opção de exclusão. 
