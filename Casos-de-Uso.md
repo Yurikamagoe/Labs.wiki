@@ -136,7 +136,7 @@ Se o cliente pagou a crédito e a operação de reembolso é rejeitada, deve-se 
 
 **Cenário de sucesso principal:** O gestor deseja atualizar alguma informação de algum item cadastrado no sistema.Para isso o gerente deve logar no sistema, e pesquisar o item pelo código ou nome desejado. Ao encontrá-lo, o mesmo irá ser selecioná-lo para que a determinada informação seja atualizada.
 
-## 3. Atualização de item cadastrado(Gestor)
+## 3. 
 
 # Casos de Uso Resumidos
 
@@ -153,3 +153,5 @@ Um cliente deseja ver os produtos que já adquiriu. Para isso, deve-se ir na aba
 ## 3. Listar fornecedores
 
 Um cliente deseja ver os fornecedores que a loja tem parceria. Para isso, deve-se ir na aba de Fornecedores→Listar Fornecedores. Então, exibe-se uma lista com todos os fornecedores.
+
+## 4. 
