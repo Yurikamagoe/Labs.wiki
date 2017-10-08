@@ -41,4 +41,9 @@ A aplicação contará com uma interface com recursos tais como: Consultar o ace
 * ///Elabore um Glossário explicando os termos mais importantes do domínio do negócio 
 
 ## Lista de Riscos
-* Atraso do projeto por indisponibilidade de algum integrante que desempenha alguma tarefa específica. 
+* Atraso do projeto por indisponibilidade de algum integrante que desempenha alguma tarefa específica.
+ 
+## Cronograma
+* Interação 1 - (06/09/2017) - (11/10/2017)
+* Interação 2 - (12/10/2017) - (15/11/2017)
+* Interação 3 - (16/11/2017) - (15/12/2017) > Olhar a data de término da disciplina
