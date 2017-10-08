@@ -56,3 +56,11 @@
 ## Alocação
 
 ![Alocação](https://i.imgur.com/ZfkFPmd.jpg)
+
+## Cadastro de Livros
+
+![Livro](https://i.imgur.com/5KtEufa.jpg)
+
+## Cadastro de Fornecedor
+
+![Fornecedor](https://i.imgur.com/rYOy35Z.jpg)
