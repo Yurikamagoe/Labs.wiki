@@ -30,6 +30,18 @@
 
 ## 3. Cadastrar Livro
 
+### Passo 1
+
+![](https://i.imgur.com/ri1rxlR.png)
+
+### Passo 2
+
+![](https://i.imgur.com/J2lFUVU.png)
+
+### Passo 3
+
+![](https://i.imgur.com/dXX01yu.png)
+
 # Especificação Suplementar
 
 # Glossário 
