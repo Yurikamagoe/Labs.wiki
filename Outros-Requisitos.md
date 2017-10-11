@@ -53,7 +53,7 @@ Imaginamos a aplicação para venda e locação de livros, tolerante a falhas e 
 ## Posicionamento
 Os produtos já existentes são adaptáveis aos negócios dos clientes em termmos de possibilitar regras de negócio e projetos de redes variáveis (por exemplo, arquiteturas diferentes). Nenhum deles pode trabalhar ora em modo online ora em modo offline, adaptando-se dinamicamente dependendo das falhas. Da mesma forma, há  a dificuldade de integração com mecanismos de terceiros.
 
-Basicamente, o aplicativo é um sistema de gerenciamento de vendas e locações de produtos da biblioteca Soul Society, cujo público alvo são os clientes da mesma. As características mais notáveis são a interface feita por profissionais com experiência na área de interação humano-computador, ou seja, a interface foi propositalmente projetada para facilitar a aprendizagem do usuário. O grande diferencial do aplicativo é a utilização de algumas funcionalidades de modo offline e a navegação pelo mesmo sem a necessidade de login.
+Basicamente, o aplicativo é um sistema de gerenciamento de vendas e locações de produtos da biblioteca Soul Society, cujo público alvo são os clientes da mesma. As características mais notáveis são a interface feita por profissionais com experiência na área de interação humano-computador, ou seja, a interface foi propositalmente projetada para facilitar a aprendizagem e utilização do usuário. O grande diferencial do aplicativo é a utilização de algumas funcionalidades de modo offline e a navegação pelo mesmo sem a necessidade de login.
 
 # Regras de Domínio
 
