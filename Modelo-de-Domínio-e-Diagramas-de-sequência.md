@@ -67,3 +67,64 @@
 ## Cadastro de Fornecedor
 
 ![Fornecedor](https://i.imgur.com/rYOy35Z.jpg)
+
+# Contratos de operação
+
+**Operação:**  ComprarLivros(idTem: Item,quant: int)
+
+**Referência:**  CDU Realização de Compra
+
+**Pré-Condições:** Existe uma venda em andamento
+
+**Pós-Condições:** 
+
+* Criou-se uma instância _l_ ItemVenda com idItem e quant
+
+* Associou-se _l_ a Venda
+
+* Associou-se l ao Produto referente
+
+* Removeu-se quantidade do Produto em estoque
+
+* Associou-se l ao Histórico do cliente
+
+
+**Operação:**  LocarLivros(idTem: Item,quant: int,tempoLoc: int)
+
+**Referência:**  CDU Locação
+
+**Pré-Condições:** Existe uma locação em andamento
+
+**Pós-Condições:** 
+
+
+* Criou-se uma instância _l_ ItemLocado com idItem, quant e tempoLoc
+
+* Associou-se _l_ a Locacao
+
+* Associou-se l ao Produto referente
+
+* l.tempoLocado tornou - se tempoLoc
+
+* Removeu-se quantidade do Produto em estoque
+
+* Associou-se l ao Histórico do cliente
+
+
+**Operação:**  insereLivros(nome: String, prefacio: String,codigo:int, editora: String, quantidade: int)
+
+**Referência:**  CDU Cadastro de Livros
+
+**Pré-Condições:** Existe um cadastro em andamento
+
+**Pós-Condições:**
+
+* Foi criada uma i  de Item
+
+* Item.quantidade tornou-se quantidade 
+
+* Associou-se i a Loja
+ 
+
+
+
