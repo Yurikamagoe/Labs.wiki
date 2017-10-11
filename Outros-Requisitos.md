@@ -44,14 +44,37 @@
 
 # Especificação Suplementar
 
+## Introdução
+
+Esta seção é o repositório dos requisitos do aplicativo da Biblioteca Soul Society que não foram documentados nos casos de uso.
+
+## Funcionalidade
+
+**Registro e tratamento de erros**
+Registrar possíveis erros do aplicativo em arquivos de log.
+
+**Segurança**
+Em determinadas áreas do aplicativo será necessário realizar a autenticação para se ter acesso.
+
+## Usabilidade
+
+O aplicativo tem uma interface bem simples, de fácil uso, sem muitos detalhes que possam causar problemas a experiência de uso do usuário. A interface também é fácil aprendizado e memorização, contém elementos bem identificados.
+
+ 
+
+
+
+
+
+
 # Visão
 ## Introdução
 Imaginamos a aplicação para venda e locação de livros, tolerante a falhas e com flexibilidade para atender diversas regras de negócios variáveis de acordo com o usuário, múltiplos mecanismos de interface e possibilidade de acesso móvel.
 
 ## Posicionamento
-Os produtos já existentes são adaptáveis aos negócios dos clientes em termos de possibilitar regras de negócio e projetos de redes variáveis (por exemplo, arquiteturas diferentes). Nenhum deles pode trabalhar ora em modo online ora em modo offline, adaptando-se dinamicamente dependendo das falhas. Da mesma forma, há  a dificuldade de integração com mecanismos de terceiros.
+Os produtos já existentes são adaptáveis aos negócios dos clientes em termmos de possibilitar regras de negócio e projetos de redes variáveis (por exemplo, arquiteturas diferentes). Nenhum deles pode trabalhar ora em modo online ora em modo offline, adaptando-se dinamicamente dependendo das falhas. Da mesma forma, há  a dificuldade de integração com mecanismos de terceiros.
 
-Basicamente, o aplicativo é um sistema de gerenciamento de vendas e locações de produtos da biblioteca Soul Society, cujo público alvo são os clientes da mesma. As características mais notáveis são as interfaces feitas por profissionais com experiência na área de interação humano-computador, ou seja, a interface foi propositalmente projetada para facilitar a aprendizagem e utilização do usuário. O grande diferencial do aplicativo é a utilização de algumas funcionalidades de modo offline , a navegação pelo mesmo sem a necessidade de login, além de um atendente online para sanar dúvidas.
+Basicamente, o aplicativo é um sistema de gerenciamento de vendas e locações de produtos da biblioteca Soul Society, cujo público alvo são os clientes da mesma. As características mais notáveis são a interface feita por profissionais com experiência na área de interação humano-computador, ou seja, a interface foi propositalmente projetada para facilitar a aprendizagem e utilização do usuário. O grande diferencial do aplicativo é a utilização de algumas funcionalidades de modo offline e a navegação pelo mesmo sem a necessidade de login.
 
 
 ## Objetivos do usuário
@@ -61,13 +84,7 @@ Os usuários necessitam de um sistema para satisfazer os seguintes objetivos
 * Atendente Online : Sanar quaisquer dúvidas de usuários do sistema;
 * Sistema : Gerenciar vendas e locações.
 
-## Visão geral do produto
-### Resumo das características do sistema
-* Captação de vendas;
-* Autorização de pagamentos (crédito, débito, depósito, pagamento online);
-* Administração do sistema : usuários, segurança, códigos de produtos;
-* Transações em tempo real, baseados nos padrões da indústria.
-
+##Visão geral do produto
 
 # Regras de Domínio
 
