@@ -38,3 +38,37 @@
 
 # Regras de Domínio
 
+**ID**: Pagamento com cartões.
+
+Regra: Compra deve ser confirmada pela operadora do cartão.
+Mutabilidade:Baixa. Dependendo do tipo de cartão (crédito ou débito), a operadora do cartão tem a liberdade de escolher taxas ou outras formas de pagamento pelo produto que foi comprando.
+Fonte:Política adotada por grande parte dos negócios de comprar online.
+
+**ID**:Regras de imposto.
+
+Regra: Todo produto comercializado em solo brasileiro exige uma taxa de impostos em cima do preço total. Consultar leis governamentais para mais detalhes.
+Mutabilidade: Alto. Leis de impostos mudam anualmente. Dependente também da economia nacional, podendo assim gerar um crescimento ou decrescimento no preço de produtos.
+Fonte: Leis nacionais e Constituição brasileira.
+
+**ID**: Regras de frete.
+
+Regra: Frete é o valor pago para a transportadora pelo produto. Dependendo da localidade esse valor pode aumentar o diminuir. Toda taxa de frete é realizada pela transportadora responsável.
+Mutabilidade: Alta. Dependendo da localidade, o valor pode ter taxas adicionais. Dependente apenas da transportadora responsável, que faz os ajustes para as entregas.
+Fonte: Transportador responsável em solo nacional.
+
+**ID**:Devoluções
+
+Regra:No caso de devoluções de produtos, apenas para compras feitas por cartões, o valor do produto será creditado no cartão do cliente e apenas dessa forma. Caso o cliente não fez uma compra usando algum tipo de cartão, o valor do produto será depositado em uma conta informado pelo cliente. Nos 2 casos acima, para produtos físicos, o valor só será ressarcido quando o produto já estiver em transido à devolução.
+Mutabilidade:Baixa. Dependendo apenas das mudanças de regras da loja.
+Fonte:Política de autorização de crédito e termos de concordância da loja.
+
+
+
+
+
+
+
+
+
+
+
