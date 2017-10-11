@@ -1,4 +1,4 @@
-![](http://static.tumblr.com/tabsxnf/k8ymewfh6/bleach-shinigami_license.jpg)![]
+![](http://static.tumblr.com/tabsxnf/k8ymewfh6/bleach-shinigami_license.jpg)
 # Interação 1
 
 * ## [Fase de Concepção](https://github.com/Yurikamagoe/Labs/wiki/Fase-de-Concep%C3%A7%C3%A3o)
