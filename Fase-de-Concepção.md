@@ -37,9 +37,6 @@ A aplicação contará com uma interface com recursos tais como: Consultar o ace
 ## Restrições: 
 * Geográfica - Apenas para usuários da localidade da biblioteca Soul Society.
 
-## Glossário
-* ///Elabore um Glossário explicando os termos mais importantes do domínio do negócio 
-
 ## Lista de Riscos
  
 **Risco de negócio:** Compra não pode ser concluída por motivos de falta de crédito
@@ -68,4 +65,4 @@ todos os problemas requisitados pelo sistema.
 ## Cronograma
 * Interação 1 - (06/09/2017) - (11/10/2017)
 * Interação 2 - (12/10/2017) - (15/11/2017)
-* Interação 3 - (16/11/2017) - (15/12/2017) > Olhar a data de término da disciplina
+* Interação 3 - (16/11/2017) - (15/12/2017)
