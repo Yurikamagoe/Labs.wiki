@@ -54,7 +54,7 @@ Os produtos já existentes são adaptáveis aos negócios dos clientes em termmo
 Basicamente, o aplicativo é um sistema de gerenciamento de vendas e locações de produtos da biblioteca Soul Society, cujo público alvo são os clientes da mesma. As características mais notáveis são a interface feita por profissionais com experiência na área de interação humano-computador, ou seja, a interface foi propositalmente projetada para facilitar a aprendizagem e utilização do usuário. O grande diferencial do aplicativo é a utilização de algumas funcionalidades de modo offline e a navegação pelo mesmo sem a necessidade de login.
 
 
-##Objetivos do usuário
+## Objetivos do usuário
 Os usuários necessitam de um sistema para satisfazer os seguintes objetivos
 * Gerente do sistema : tratar devoluções, cadastrar e editar itens, cadastrar e editar fornecedores.
 *
