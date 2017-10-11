@@ -1,3 +1,4 @@
+![](https://img00.deviantart.net/05d4/i/2015/342/3/0/bleach_shinigami_representative_badge_fill_by_mr_droy-d9jghzw.png)
 # Interação 1
 
 * ## [Fase de Concepção](https://github.com/Yurikamagoe/Labs/wiki/Fase-de-Concep%C3%A7%C3%A3o)
