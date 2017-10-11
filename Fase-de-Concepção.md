@@ -41,8 +41,30 @@ A aplicação contará com uma interface com recursos tais como: Consultar o ace
 * ///Elabore um Glossário explicando os termos mais importantes do domínio do negócio 
 
 ## Lista de Riscos
-* Atraso do projeto por indisponibilidade de algum integrante que desempenha alguma tarefa específica.
  
+**Risco de negócio:** Compra não pode ser concluída por motivos de falta de crédito
+(para pagamentos com cartões de credito). O usuário será informado o motivo da
+falha na compra e será oferecido uma outra forma de pagamento.
+
+**Risco técnico:** Caso o usuário estiver efetuando uma compra e o sistema apresentar
+falhas de carregamento ou validação (por motivos de alto tráfico de usuário ou
+problemas de aplicação), uma mensagem será redirecionada ao usuário,
+apresentando a opção de entrar em contato com o suporte técnico da aplicação
+para maiores detalhes.
+
+**Risco de recursos:** Caso o usuário queira fazer uma compra específica, mas a
+aplicação não atende aos requisitos necessários, haverá a opção “fale conosco”,
+onde o usuário poderá entrar em contato com a empresa e negociar a melhor forma
+cabível para o cliente.
+
+**Risco de cronograma:** Toda compra online dará um prazo específico para entrega do
+produto na localidade do cliente (definida pela transportadora). Caso o produto não
+chegue ao cliente no espaço de tempo especificado, o usuário poderá entrar em
+contato com a empresa via aplicação. O problema então será repassado para a
+transportadora mas ficará a supervisão da empresa responsável pelo produto. Caso
+o problema persista, o usuário poderá escolher a opção de devolução, especificando
+todos os problemas requisitados pelo sistema.
+
 ## Cronograma
 * Interação 1 - (06/09/2017) - (11/10/2017)
 * Interação 2 - (12/10/2017) - (15/11/2017)
