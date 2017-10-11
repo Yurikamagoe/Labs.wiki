@@ -46,6 +46,8 @@
 *- Nota fiscal eletrônica, recibo*
 
 ## Modelo de Domínio do Projeto
+### Editarrrrr
+![dominio](https://i.imgur.com/xQIUJrf.jpg)
 
 # Diagramas de Sequência
 
