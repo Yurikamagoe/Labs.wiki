@@ -51,6 +51,7 @@
 Imaginamos a aplicação para venda e locação de livros, tolerante a falhas e com flexibilidade para atender diversas regras de negócios variáveis de acordo com o usuário, múltiplos mecanismos de interface e possibilidade de acesso móvel.
 
 ## Posicionamento
+
 # Regras de Domínio
 
 **ID**: Pagamento com cartões.
