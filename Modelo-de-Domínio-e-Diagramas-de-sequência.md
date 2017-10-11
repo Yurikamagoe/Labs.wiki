@@ -55,7 +55,7 @@
 
 ![Venda](https://i.imgur.com/DZZ0UQ7.jpg)
 
-## Alocação
+## Locação
 
 ![Alocação](https://i.imgur.com/ZfkFPmd.jpg)
 
