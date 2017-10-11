@@ -46,24 +46,32 @@
 
 ## Introdução
 
-Esta seção é o repositório dos requisitos do aplicativo da Biblioteca Soul Society que não foram documentados nos casos de uso.
+Esta seção é o repositório dos requisitos do aplicativo da Biblioteca Soul Society.
 
-## Funcionalidade
+
+##Locação
+
+### Funcionalidade
 
 **Registro e tratamento de erros**
 
-Registrar possíveis erros do aplicativo em arquivos de log.
+Registrar em arquivos de log possíveis erros que venham o ocorrer durante a locação, para depois trata-los. 
 
 **Segurança**
 
-Em determinadas áreas do aplicativo será necessário realizar a autenticação para se ter acesso.
+Nessa área do aplicativo é necessário autenticar-se para concluir a operação.
 
-## Usabilidade
+### Usabilidade
 
-O aplicativo tem uma interface bem simples, de fácil uso, sem muitos detalhes que possam causar problemas a experiência de uso do usuário. A interface também é fácil aprendizado e memorização, contém elementos bem identificados.
+A tela de locação tem uma interface bem simples e fácil de usar, contendo somente informações essências, evitando assim atrapalhar a experiência de uso do usuário. Além disso é de fácil aprendizado e memorização.
 
+### Confiabilidade
+
+O aplicativo tem de facilidade na recuperação de erros, que venham ocorrer durante a execução.
  
+### Hardware e interfaces de interesse
 
+Dispositivos móveis
 
 
 
