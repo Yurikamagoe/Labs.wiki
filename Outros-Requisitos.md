@@ -61,6 +61,8 @@ Os usuários necessitam de um sistema para satisfazer os seguintes objetivos
 * Atendente Online : Sanar quaisquer dúvidas de usuários do sistema;
 * Sistema : Gerenciar vendas e locações.
 
+##Visão geral do produto
+
 # Regras de Domínio
 
 **ID**: Pagamento com cartões.
