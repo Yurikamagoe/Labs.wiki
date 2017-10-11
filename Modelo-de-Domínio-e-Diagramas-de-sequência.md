@@ -1,4 +1,5 @@
 # Modelo de domínio
+
 ## Lista de Categorias
 
 **1.Transações de Negócio**
@@ -46,8 +47,8 @@
 *- Nota fiscal eletrônica, recibo*
 
 ## Modelo de Domínio do Projeto
-### Editarrrrr
-![dominio](https://i.imgur.com/xQIUJrf.jpg)
+
+![](https://i.imgur.com/jNomiS3.jpg)
 
 # Diagramas de Sequência
 
