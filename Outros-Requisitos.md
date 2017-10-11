@@ -56,8 +56,11 @@ Basicamente, o aplicativo é um sistema de gerenciamento de vendas e locações 
 
 ## Objetivos do usuário
 Os usuários necessitam de um sistema para satisfazer os seguintes objetivos
-* Gerente do sistema : tratar devoluções, cadastrar e editar itens, cadastrar e editar fornecedores.
-*
+* Gerente do sistema : tratar devoluções, cadastrar e editar produtos, cadastrar e editar fornecedores, editar usuários;
+* Biblioteca física : Fornecer dados de estoque;
+* Atendente Online : Sanar quaisquer dúvidas de usuários do sistema;
+* Sistema : Gerenciar vendas e locações.
+
 # Regras de Domínio
 
 **ID**: Pagamento com cartões.
