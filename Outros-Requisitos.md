@@ -51,6 +51,10 @@
 Imaginamos a aplicação para venda e locação de livros, tolerante a falhas e com flexibilidade para atender diversas regras de negócios variáveis de acordo com o usuário, múltiplos mecanismos de interface e possibilidade de acesso móvel.
 
 ## Posicionamento
+### Oportunidade de negócio
+Os produtos já existentes são adaptáveis aos negócios dos clientes em termmos de possibilitar regras de negócio e projetos de redes variáveis (por exemplo, arquiteturas diferentes). Nenhum deles pode trabalhar ora em modo online ora em modo offline, adaptando-se dinamicamente dependendo das falhas. Da mesma forma, há  a dificuldade de integração com mecanismos de terceiros.
+
+### Definição do problema
 
 # Regras de Domínio
 
