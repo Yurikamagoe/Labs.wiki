@@ -34,9 +34,6 @@ Público em geral que deseja comprar e reservar livros da biblioteca Soul Societ
 A aplicação ajudará o gerenciamento de vendas e reservas de livros da biblioteca Soul Society, como também facilitará o acesso e compra para os usuários. A aplicação será desenvolvida para web e aplicativo para o windows.
 A aplicação contará com uma interface com recursos tais como: Consultar o acervo da biblioteca, opções de pesquisa avançado, reservar e comprar livros online, verificar disponibilidade de livros em estoque, verificar informações de autor e datas de lançamento. 
 
-## Restrições: 
-* Geográfica - Apenas para usuários da localidade da biblioteca Soul Society.
-
 ## Lista de Riscos
  
 **Risco de negócio:** Compra não pode ser concluída por motivos de falta de crédito
