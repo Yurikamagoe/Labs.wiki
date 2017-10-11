@@ -53,7 +53,7 @@
 
 ## Venda
 
-![Venda](https://i.imgur.com/DZZ0UQ7.jpg)
+![](https://i.imgur.com/UF0TJXh.jpg)
 
 ## Locação
 
