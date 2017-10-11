@@ -51,9 +51,11 @@ Esta seção é o repositório dos requisitos do aplicativo da Biblioteca Soul S
 ## Funcionalidade
 
 **Registro e tratamento de erros**
+
 Registrar possíveis erros do aplicativo em arquivos de log.
 
 **Segurança**
+
 Em determinadas áreas do aplicativo será necessário realizar a autenticação para se ter acesso.
 
 ## Usabilidade
