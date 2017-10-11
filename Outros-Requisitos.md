@@ -61,8 +61,13 @@ Os usuários necessitam de um sistema para satisfazer os seguintes objetivos
 * Atendente Online : Sanar quaisquer dúvidas de usuários do sistema;
 * Sistema : Gerenciar vendas e locações.
 
-
 ## Visão geral do produto
+### Resumo das características do sistema
+* Captação de vendas;
+* Autorização de pagamentos (crédito, débito, depósito, pagamento online);
+* Administração do sistema : usuários, segurança, códigos de produtos;
+* Transações em tempo real, baseados nos padrões da indústria.
+
 
 # Regras de Domínio
 
