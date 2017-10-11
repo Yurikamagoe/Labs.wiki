@@ -68,14 +68,14 @@ A tela de locação tem uma interface bem simples e fácil de usar, contendo som
 ### Confiabilidade
 
 O aplicativo tem de facilidade na recuperação de erros, que venham ocorrer durante a execução.
+
+### Manutenibilidade
+
+Facilidade de configuração e adaptação.
  
 ### Hardware e interfaces de interesse
 
 Dispositivos móveis
-
-
-
-
 
 # Visão
 ## Introdução
