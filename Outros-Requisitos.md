@@ -47,6 +47,7 @@
 # Glossário 
 
 # Visão
+## Introdução
 
 # Regras de Domínio
 
