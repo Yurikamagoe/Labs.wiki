@@ -60,7 +60,7 @@ Nessa área do aplicativo é necessário autenticar-se para concluir a operaçã
 
 ## Usabilidade
 
-A tela de locação tem uma interface bem simples e fácil de usar, contendo somente informações essências, evitando assim atrapalhar a experiência de uso do usuário. Além disso é de fácil aprendizado e memorização.
+As telas do aplicativo tem uma interface bem simples e fácil de usar, contendo somente informações essências, evitando assim atrapalhar a experiência de uso do usuário. Além disso é de fácil aprendizado e memorização.
 
 ## Confiabilidade
 
