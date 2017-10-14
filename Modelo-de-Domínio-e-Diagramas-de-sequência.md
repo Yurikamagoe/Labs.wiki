@@ -48,7 +48,7 @@
 
 ## Modelo de Domínio do Projeto
 
-![](https://i.imgur.com/nc0RFcq.jpg)
+![](https://i.imgur.com/pZfN8BI.jpg)
 
 # Diagramas de Sequência
 
