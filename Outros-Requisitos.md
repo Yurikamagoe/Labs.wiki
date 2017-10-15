@@ -52,11 +52,11 @@ Esta seção é o repositório dos requisitos do aplicativo da Biblioteca Soul S
 
 **Registro e tratamento de erros**
 
-Registrar em arquivos de log possíveis erros que venham o ocorrer durante a locação, para depois trata-los. 
+Registrar em arquivos de log possíveis erros que venham o ocorrer durante o uso, para depois trata-los.
 
 **Segurança**
 
-Nessa área do aplicativo é necessário autenticar-se para concluir a operação.
+Em algumas partes do aplicativo será necessário autenticar-se para concluir a operação.
 
 ## Usabilidade
 
@@ -72,7 +72,7 @@ Facilidade de configuração e adaptação.
  
 ## Hardware e interfaces de interesse
 
-Dispositivos móveis
+Dispositivos móveis.
 
 # Visão
 ## Introdução
