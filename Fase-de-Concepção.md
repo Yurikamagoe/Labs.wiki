@@ -36,9 +36,17 @@ A aplicação contará com uma interface com recursos tais como: Consultar o ace
 
 ## Lista de Riscos
  
-**Risco de negócio:** Compra não pode ser concluída por motivos de falta de crédito
-(para pagamentos com cartões de credito). O usuário será informado o motivo da
-falha na compra e será oferecido uma outra forma de pagamento.
+**Risco de Projeto:**
+* **Cronograma -** Caso o tempo de projeto seja insuficiente ou por atraso: Causado por falta de profissionais, lugares adequados para trabalhar ou acidentes de trabalho.
+* **Recursos -** Verba insuficiente para concluir os requisitos necessários.
+
+**Risco Técnico:** 
+* **Implementação -** Complexidade elevada na implementação das funcionalidades requeridas.
+
+**Risco de Negócio**
+* **Orçamento -** Perda de investimento ou desinteresse do investidor na continuidade do projeto.
+
+
 
 **Risco técnico:** Caso o usuário estiver efetuando uma compra e o sistema apresentar
 falhas de carregamento ou validação (por motivos de alto tráfico de usuário ou
