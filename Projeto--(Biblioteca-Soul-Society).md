@@ -13,6 +13,6 @@
 
 # Interação 2
 
-* ## [Diagrama de Pacote]
+* ## [Diagrama de Pacote](https://github.com/Yurikamagoe/Labs/wiki/Diagrama-de-Estado)
 
 * ## [Diagramas de Atividade](https://github.com/Yurikamagoe/Labs/wiki/Diagramas-de-Atividade)
