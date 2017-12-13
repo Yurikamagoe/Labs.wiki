@@ -46,27 +46,6 @@ A aplicação contará com uma interface com recursos tais como: Consultar o ace
 **Risco de Negócio**
 * **Orçamento -** Perda de investimento ou desinteresse do investidor na continuidade do projeto.
 
-
-
-**Risco técnico:** Caso o usuário estiver efetuando uma compra e o sistema apresentar
-falhas de carregamento ou validação (por motivos de alto tráfico de usuário ou
-problemas de aplicação), uma mensagem será redirecionada ao usuário,
-apresentando a opção de entrar em contato com o suporte técnico da aplicação
-para maiores detalhes.
-
-**Risco de recursos:** Caso o usuário queira fazer uma compra específica, mas a
-aplicação não atende aos requisitos necessários, haverá a opção “fale conosco”,
-onde o usuário poderá entrar em contato com a empresa e negociar a melhor forma
-cabível para o cliente.
-
-**Risco de cronograma:** Toda compra online dará um prazo específico para entrega do
-produto na localidade do cliente (definida pela transportadora). Caso o produto não
-chegue ao cliente no espaço de tempo especificado, o usuário poderá entrar em
-contato com a empresa via aplicação. O problema então será repassado para a
-transportadora mas ficará a supervisão da empresa responsável pelo produto. Caso
-o problema persista, o usuário poderá escolher a opção de devolução, especificando
-todos os problemas requisitados pelo sistema.
-
 ## Cronograma
 * Interação 1 - (06/09/2017) - (11/10/2017)
 * Interação 2 - (12/10/2017) - (15/11/2017)
