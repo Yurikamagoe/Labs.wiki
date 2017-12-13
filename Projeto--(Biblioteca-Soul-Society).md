@@ -10,3 +10,9 @@
 * ## [Modelo de Domínio e Diagrama de Sequência](https://github.com/Yurikamagoe/Labs/wiki/Modelo-de-Dom%C3%ADnio-e-Diagramas-de-sequ%C3%AAncia)
 
 * ## [Diagrama de Comunicação](https://github.com/Yurikamagoe/Labs/wiki/Diagramas-de-Comunica%C3%A7%C3%A3o)
+
+# Interação 2
+
+* ## [Diagrama de Pacote]
+
+* ## [Diagramas de Atividade](https://github.com/Yurikamagoe/Labs/wiki/Diagramas-de-Atividade)
