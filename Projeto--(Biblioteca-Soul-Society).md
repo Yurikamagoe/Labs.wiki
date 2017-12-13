@@ -18,3 +18,5 @@
 * ## [Diagrama de Pacote](https://github.com/Yurikamagoe/Labs/wiki/Diagrama-de-Estado)
 
 * ## [Diagramas de Atividade](https://github.com/Yurikamagoe/Labs/wiki/Diagramas-de-Atividade)
+
+* ## [Diagramas de Máquina de Estado](https://github.com/Yurikamagoe/Labs/wiki/Diagrama-de-M%C3%A1quina-de-Estado)
