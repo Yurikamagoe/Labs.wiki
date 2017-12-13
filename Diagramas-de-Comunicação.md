@@ -1,15 +1,18 @@
 
 
 ## Locação
-![Locação](https://i.imgur.com/uq1IQPV.jpg)
+<a href="https://imgur.com/6yeVNcc"><img src="https://i.imgur.com/6yeVNcc.jpg" title="source: imgur.com" /></a>
 ***
 
-## Venda
-![Venda](https://i.imgur.com/IRNcxn5.jpg)
+## Compra
+<a href="https://imgur.com/gWIMpHP"><img src="https://i.imgur.com/gWIMpHP.jpg" title="source: imgur.com" /></a>
 ***
 
 ## Cadastro de Livros
-![Inserir Livros](https://i.imgur.com/POYBnYC.jpg)
+<a href="https://imgur.com/hqAbPyc"><img src="https://i.imgur.com/hqAbPyc.jpg" title="source: imgur.com" /></a>
+
+## Cadastro de Fornecedor
+<a href="https://imgur.com/oHMBrS2"><img src="https://i.imgur.com/oHMBrS2.jpg" title="source: imgur.com" /></a>
 
 
 
