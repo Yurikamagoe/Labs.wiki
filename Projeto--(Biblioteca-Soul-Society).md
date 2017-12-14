@@ -1,5 +1,5 @@
 ![](http://static.tumblr.com/tabsxnf/k8ymewfh6/bleach-shinigami_license.jpg)
-# Interação 1
+# Iteração 1
 
 * ## [Fase de Concepção](https://github.com/Yurikamagoe/Labs/wiki/Fase-de-Concep%C3%A7%C3%A3o)
 
@@ -11,7 +11,7 @@
 
 * ## [Diagrama de Comunicação](https://github.com/Yurikamagoe/Labs/wiki/Diagramas-de-Comunica%C3%A7%C3%A3o)
 
-# Interação 2
+# Iteração 2
 
 * ## [Diagramas de Classe](https://github.com/Yurikamagoe/Labs/wiki/Diagrama-de-Classe)
 
