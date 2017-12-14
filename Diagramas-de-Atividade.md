@@ -4,7 +4,7 @@
 
 # Aluguel de Livro
 
-<a href="https://imgur.com/a/8bcj3"><img src="hhttps://imgur.com/a/8bcj3.jpg" title="source: imgur.com" /></a>
+<a href="https://imgur.com/rZXUzM1"><img src="https://imgur.com/rZXUzM1.jpg" title="source: imgur.com" /></a>
 
 # Cadastrar Livro
 
