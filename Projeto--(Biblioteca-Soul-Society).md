@@ -15,7 +15,7 @@
 
 * ## [Diagramas de Classe](https://github.com/Yurikamagoe/Labs/wiki/Diagrama-de-Classe)
 
-* ## [Diagrama de Pacote](https://github.com/Yurikamagoe/Labs/wiki/Diagrama-de-Estado)
+* ## [Diagrama de Pacote](https://github.com/Yurikamagoe/Labs/wiki/Diagrama-de-Pacotes)
 
 * ## [Diagramas de Atividade](https://github.com/Yurikamagoe/Labs/wiki/Diagramas-de-Atividade)
 
