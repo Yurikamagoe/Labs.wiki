@@ -1,1 +1,0 @@
-<a href="https://imgur.com/zfPiCSu"><img src="https://imgur.com/zfPiCSu.jpg" title="source: imgur.com" /></a>
