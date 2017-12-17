@@ -23,10 +23,12 @@
 
 # Correções
 
-* ## Lista de Riscos (Interação 1)
+* ## Lista de Riscos (Iteração 1)
 
-* ## Testes do Código-Fonte(Interação 2)
+* ## Diagramas de Comunicação (Iteração 1)
 
-* ## Diagrama de Classes(Interação 2)
+* ## Testes do Código-Fonte(Iteração 2)
 
-* ## Diagrama de Pacotes(Interação 2)
+* ## Diagrama de Classes(Iteração 2)
+
+* ## Diagrama de Pacotes(Iteração 2)
